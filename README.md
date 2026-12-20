@@ -1,20 +1,31 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Ian684 — RISC-V, FPGA Acceleration & Zero-Dependency EDA" width="100%">
+  <img src="assets/banner.png" alt="Ian684 — RISC-V, FPGA / EDA, Security & Offline Dev Tools" width="100%">
 </p>
 
-I build **hardware-accelerated systems**, **RISC-V SoCs**, and **zero-dependency, offline-verifiable EDA & developer tools** in Verilog, Python, and Rust.
+I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**, **offline-verifiable developer/reliability tools**, **security & Edge AI systems**, and **competitive programming / online judge projects** — mostly in **Verilog, Python, and Rust**.
 
 ---
 
-### Flagship Hardware Project
+### What I Work On
+
+- **Hardware & EDA** — Custom RISC-V AI SoCs (SKY130 pre-tapeout), PYNQ-Z2 FPGA accelerators, and 31 standalone zero-dependency EDA tools
+- **Verifiable Developer & Ops Tools** — Local-first CLIs focused on counterexamples, crash replay, config drift, and CI/token diagnostics
+- **Security & Edge AI** — Security telemetry policy optimization, AI security practice, CTF writeups, and Raspberry Pi computer vision
+- **Algorithms & Judging Systems** — Online judge research, adaptive time limits, CPE/APCS tooling, and algorithm writeups
+
+---
+
+### 1. RISC-V SoC & ASIC
 
 - **[fault-v](https://github.com/Ian684/fault-v)** — RISC-V RV32I multi-cycle SoC extended with 12 custom quantized-NN instructions, DMA, DOT4 accelerator, and 36 KiB SRAM, taken from RTL to pre-tapeout layout on open-source **SKY130** (LibreLane / OpenSTA / KLayout). **21.2×** faster INT8 dot product vs. base RV32I; **5.20×** CNN inference speedup on PYNQ-Z2; DRC/LVS/STA/IR-EM clean.
+- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** — Planned software ecosystem hub for the Fault-V RISC-V AI SoC.
+- **[verilog](https://github.com/Ian684/verilog)** — Standalone Verilog hardware modules and experiments.
 
 ---
 
-### FPGA Acceleration & EDA Ecosystem (`31` Standalone Tools via [`fpga-flow`](https://github.com/Ian684/fpga-flow))
+### 2. FPGA Acceleration & EDA Toolchain (`31` Standalone Tools via [`fpga-flow`](https://github.com/Ian684/fpga-flow))
 
-Every tool is an **independent, zero-dependency Python repository** (MIT License, CI-tested, unified `schema_version: "1.0"` JSON output). [`fpga-flow`](https://github.com/Ian684/fpga-flow) acts as a thin, flexible interface so you can run a single tool or compose any subset.
+Every tool is an **independent, zero-dependency Python repository** (MIT License, CI-tested, unified `schema_version: "1.0"` JSON output). [`fpga-flow`](https://github.com/Ian684/fpga-flow) is a thin interface so you can run one tool alone or compose any subset.
 
 ```mermaid
 flowchart LR
@@ -36,6 +47,8 @@ flowchart LR
 | **S5 · Impl & PPA** | [tcl-gen](https://github.com/Ian684/tcl-gen) · [util-budget](https://github.com/Ian684/util-budget) · [sta-digest](https://github.com/Ian684/sta-digest) · [pipe-cut](https://github.com/Ian684/pipe-cut) · [pwr-budget](https://github.com/Ian684/pwr-budget) · [synth-diff](https://github.com/Ian684/synth-diff) |
 | **S6 · Debug & Release** | [ila-digest](https://github.com/Ian684/ila-digest) · [fpga-bench](https://github.com/Ian684/fpga-bench) · [bit-manifest](https://github.com/Ian684/bit-manifest) |
 
+> **Companion interactive / waveform tools:** [AccelScope](https://github.com/Ian684/AccelScope) (C/C++ loop → RTL/PnR exploration) · [StallMap](https://github.com/Ian684/StallMap) (streaming FIFO sizing & backpressure sim) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) (first-divergence VCD diff CLI)
+
 > **Quick try:**
 > ```sh
 > git clone https://github.com/Ian684/fpga-flow.git && cd fpga-flow
@@ -43,16 +56,50 @@ flowchart LR
 > python -m fpga_flow run --profile p0-core --target pynq-z2 --html report.html
 > ```
 
-Also check out interactive/companion hardware tools: [AccelScope](https://github.com/Ian684/AccelScope) · [StallMap](https://github.com/Ian684/StallMap) · [vcd-diverge](https://github.com/Ian684/vcd-diverge)
-
 ---
 
-### Other Featured Projects
+### 3. Offline Dev, Reliability & Simulation Tools
+
+Local-first, reproducible CLIs built around minimal counterexamples, replay, and zero external dependencies:
 
 | Project | Lang | Description |
 | --- | --- | --- |
-| [token-autopsy](https://github.com/Ian684/token-autopsy) | Rust | Local analysis of AI coding agent token usage: flame graphs, waste findings, no API key required. |
-| [Confsequence](https://github.com/Ian684/Confsequence) | Rust | Trace configuration values to their sources, diff effective changes across Git revisions, and verify counterexamples offline. |
+| [token-autopsy](https://github.com/Ian684/token-autopsy) | Rust | Analyze where AI coding agent tokens went: flame graphs, waste findings, progress — local, no API key. |
+| [Confsequence](https://github.com/Ian684/Confsequence) | Rust | Trace config values to their sources, diff effective changes across Git revisions, and verify counterexamples offline. |
+| [recovery-cartographer](https://github.com/Ian684/recovery-cartographer) | Python | Bounded workflow recovery auditor with shortest counterexamples, SQLite crash replay, and an interactive recovery atlas. |
+| [patch-paradox](https://github.com/Ian684/patch-paradox) | Python | Auditor for order-sensitive JSON patches, minimal conflicts, and reproducible counterexamples. |
+| [last-straw](https://github.com/Ian684/last-straw) | Python | Find minimal overload combinations, pivotal contributors, and low-cost ways to restore capacity. |
+| [ci-failure-digest](https://github.com/Ian684/ci-failure-digest) | Python | Extract, deduplicate, and summarize CI/CD failure logs into Markdown and JSON reports. |
+| [question-budget](https://github.com/Ian684/question-budget) | Python | Rank the next diagnostic question by information gain per unit cost. |
+| [metric-trap](https://github.com/Ian684/metric-trap) | Python | Reproducible simulation lab for proxy incentives, metric gaming, and Goodhart-style tradeoffs. |
+| [software-evolution-lab](https://github.com/Ian684/software-evolution-lab) | Python | Artificial-life lab for evolving executable scheduling policies, lineages, and adaptation. |
+
+---
+
+### 4. Security, Telemetry & CTF
+
+| Project | Lang | Description |
+| --- | --- | --- |
 | [LogRation](https://github.com/Ian684/LogRation) | Python | Offline security telemetry policy optimizer with verifiable replay, counterexamples, and an experimental FPGA accelerator. |
-| [hamster-monitor](https://github.com/Ian684/hamster-monitor) | HTML | Raspberry Pi 5 + YOLO11n AI hamster behavior monitoring system. |
 | [AI-security-practicing](https://github.com/Ian684/AI-security-practicing) | — | Exploration and practice in AI security. |
+| [CTF_competition_writeups](https://github.com/Ian684/CTF_competition_writeups) | Python | Writeups and scripts from CTF security competitions. |
+| [picoctf_writeup](https://github.com/Ian684/picoctf_writeup) | Python | Solutions and notes for picoCTF challenges. |
+
+---
+
+### 5. Edge AI & Online Judge Systems
+
+| Project | Lang | Description |
+| --- | --- | --- |
+| [hamster-monitor](https://github.com/Ian684/hamster-monitor) | HTML | Raspberry Pi 5 + YOLO11n AI hamster behavior monitoring system. |
+| [adaptive-judge-time-limits](https://github.com/Ian684/adaptive-judge-time-limits) | Python | Empirical research and benchmarking for workload-aware adaptive time limits in multi-language online judges. |
+| [pi_oj](https://github.com/Ian684/pi_oj) | JavaScript | Raspberry Pi online judge project. |
+| [cpe-monitor](https://github.com/Ian684/cpe-monitor) | Python | Automated CPE exam history monitor. |
+
+---
+
+### 6. Competitive Programming, Coursework & Practice
+
+- **Competitive Programming & Algorithms:** [algorithm](https://github.com/Ian684/algorithm) · [Programming-Competition](https://github.com/Ian684/Programming-Competition) · [Competition-proof-document](https://github.com/Ian684/Competition-proof-document) · [apcs](https://github.com/Ian684/apcs) · [cpe_one_star](https://github.com/Ian684/cpe_one_star) · [cpe_two_stars](https://github.com/Ian684/cpe_two_stars) · [cpe_three_stars](https://github.com/Ian684/cpe_three_stars)
+- **Coursework & Personal Site:** [11501_CS203A](https://github.com/Ian684/11501_CS203A) (data structure assignments) · [Ian684.github.io](https://github.com/Ian684/Ian684.github.io)
+- **Language Practice:** [rust_project](https://github.com/Ian684/rust_project) · [c_project](https://github.com/Ian684/c_project) · [python-others](https://github.com/Ian684/python-others) · [shell-script](https://github.com/Ian684/shell-script) · [sql](https://github.com/Ian684/sql) · [jshtmlcss](https://github.com/Ian684/jshtmlcss) · [php](https://github.com/Ian684/php)
