@@ -8,13 +8,6 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 
 [Portfolio](https://ian684.github.io/) · [All repositories](https://github.com/Ian684?tab=repositories)
 
-<p align="center">
-  <a href="https://github.com/Ian684/fpga-flow/actions/workflows/ci.yml"><img src="https://github.com/Ian684/fpga-flow/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/Ian684/fpga-flow/blob/main/LICENSE"><img src="assets/badges/license-mit.svg" alt="License: MIT"></a>
-  <a href="https://github.com/Ian684/fpga-flow"><img src="assets/badges/python-3.10.svg" alt="Python 3.10+"></a>
-  <img src="assets/badges/zero-deps.svg" alt="Zero dependencies">
-</p>
-
 [Highlights](#highlights) · [What I work on](#what-i-work-on) · [How I build](#how-i-build) · [RISC-V SoC & ASIC](#risc-v-soc-and-asic) · [FPGA & EDA](#fpga-acceleration-and-eda-toolchain) · [Dev tools](#offline-dev-reliability-and-simulation-tools) · [Security](#security-telemetry-and-ctf) · [Edge AI](#edge-ai-and-online-judge-systems) · [Practice](#competitive-programming-coursework-and-practice)
 
 ## Highlights
@@ -43,7 +36,7 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 
 ## How I build
 
-- **Zero dependencies** — Python standard library only; each tool is a standalone repo.
+- **Zero dependencies (Python EDA/CLI suite)** — Python standard library only; each tool is a standalone repo.
 - **Offline-verifiable** — no API keys, deterministic `schema_version: "1.0"` JSON, committed examples.
 - **Counterexample-first** — return the smallest failing case or trace, not just a score.
 - **One command to check** — every claim ships with a way to reproduce it.
@@ -56,16 +49,29 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 
 ## FPGA Acceleration and EDA Toolchain
 
+<p>
+  <a href="https://github.com/Ian684/fpga-flow/actions/workflows/ci.yml"><img src="https://github.com/Ian684/fpga-flow/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Ian684/fpga-flow/blob/main/LICENSE"><img src="assets/badges/license-mit.svg" alt="License: MIT"></a>
+  <a href="https://github.com/Ian684/fpga-flow"><img src="assets/badges/python-3.10.svg" alt="Python 3.10+"></a>
+  <a href="https://github.com/Ian684/fpga-flow"><img src="assets/badges/zero-deps.svg" alt="Zero dependencies"></a>
+</p>
+
 Every tool is an **independent, zero-dependency Python repository** (MIT License, CI-tested, unified `schema_version: "1.0"` JSON output). [`fpga-flow`](https://github.com/Ian684/fpga-flow) is a thin interface so you can run one tool alone or compose any subset of the **31** tools.
 
 ```mermaid
-flowchart LR
-  S0["S0: Feasibility<br/>accel-roofline"] --> S1["S1: DSE & Quant<br/>conv-tiler · bitwidth-opt<br/>bram-plan · dma-budget<br/>ddr-arbiter · fxp-forge"]
-  S1 --> S2["S2: RTL & SoC<br/>systolic-gen · axi-wrap<br/>memmap-lint · csrforge<br/>rtl-link · clk-plan"]
-  S2 --> S3["S3: Static Audit<br/>rst-audit · cdc-audit<br/>fsm-audit · sdc-lint<br/>pinconflict"]
-  S3 --> S4["S4: Verification<br/>tb-forge · rv-pipe<br/>rtl-prove · wave-assert"]
-  S4 --> S5["S5: Impl & PPA<br/>tcl-gen · util-budget<br/>sta-digest · pipe-cut<br/>pwr-budget · synth-diff"]
-  S5 --> S6["S6: Debug & Release<br/>ila-digest · fpga-bench<br/>bit-manifest"]
+flowchart TB
+  subgraph R1["Front-End"]
+    direction LR
+    S0["S0: Feasibility<br/>accel-roofline"] --> S1["S1: DSE & Quant<br/>conv-tiler · bitwidth-opt<br/>bram-plan · dma-budget<br/>ddr-arbiter · fxp-forge"]
+    S1 --> S2["S2: RTL & SoC<br/>systolic-gen · axi-wrap<br/>memmap-lint · csrforge<br/>rtl-link · clk-plan"]
+    S2 --> S3["S3: Static Audit<br/>rst-audit · cdc-audit<br/>fsm-audit · sdc-lint<br/>pinconflict"]
+  end
+  subgraph R2["Back-End & Release"]
+    direction LR
+    S4["S4: Verification<br/>tb-forge · rv-pipe<br/>rtl-prove · wave-assert"] --> S5["S5: Impl & PPA<br/>tcl-gen · util-budget<br/>sta-digest · pipe-cut<br/>pwr-budget · synth-diff"]
+    S5 --> S6["S6: Debug & Release<br/>ila-digest · fpga-bench<br/>bit-manifest"]
+  end
+  S3 --> S4
 ```
 
 | Stage | Tools |
