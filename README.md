@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Ian684 — RISC-V, FPGA / EDA, Security & Offline Dev Tools" width="100%">
+  <img src="assets/banner.png" alt="Ian684 ??RISC-V, FPGA / EDA, Security & Offline Dev Tools" width="100%">
 </p>
 
 **RISC-V AI SoCs · FPGA acceleration & zero-dependency EDA · offline-verifiable developer tools**
 
-I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**, **offline-verifiable developer/reliability tools**, **security & Edge AI systems**, and **competitive programming / online judge projects** — mostly in **Verilog, Python, and Rust**.
+I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**, **offline-verifiable developer/reliability tools**, **security & Edge AI systems**, and **competitive programming / online judge projects** ??mostly in **Verilog, Python, and Rust**.
 
 [Portfolio](https://ian684.github.io/) · [All repositories](https://github.com/Ian684?tab=repositories)
 
@@ -21,38 +21,38 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 
 | Project | What it is | Signal |
 | --- | --- | --- |
-| **[fault-v](https://github.com/Ian684/fault-v)** | RV32I multi-cycle SoC with 12 custom quantized-NN instructions, DMA, a DOT4 accelerator and 36 KiB SRAM — RTL to pre-tapeout layout on open-source SKY130 | **21.2×** INT8 dot product · **5.20×** CNN speedup on PYNQ-Z2 · **744** SoC integration tests · **7,596** live inferences · **432,972** numerical checks · **195** stress rounds · DRC / LVS / STA / IR-EM clean |
-| **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** | Full software stack for the Fault-V RISC-V AI SoC — embedded OS, AI compiler, simulator, SDK, NN library, debugger, and IDE | Co-flagship with `fault-v` · Source held until competition concludes |
-| **[fpga-flow](https://github.com/Ian684/fpga-flow)** | Orchestrates **31** independent, zero-dependency Python EDA tools — run one alone or compose any subset | Feasibility → DSE & quant → RTL → audit → verification → PPA → release |
+| **[fault-v](https://github.com/Ian684/fault-v)** | RV32I multi-cycle SoC with 12 custom quantized-NN instructions, DMA, a DOT4 accelerator and 36 KiB SRAM ??RTL to pre-tapeout layout on open-source SKY130 | **21.2?** INT8 dot product · **5.20?** CNN speedup on PYNQ-Z2 · **744** SoC integration tests · **7,596** live inferences · **432,972** numerical checks · **195** stress rounds · DRC / LVS / STA / IR-EM clean |
+| **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** | Full software stack for the Fault-V RISC-V AI SoC ??embedded OS, AI compiler, simulator, SDK, NN library, debugger, and IDE | Co-flagship with `fault-v` · Source held until competition concludes |
+| **[fpga-flow](https://github.com/Ian684/fpga-flow)** | Orchestrates **31** independent, zero-dependency Python EDA tools ??run one alone or compose any subset | Feasibility ??DSE & quant ??RTL ??audit ??verification ??PPA ??release |
 | **[token-autopsy](https://github.com/Ian684/token-autopsy)** | Local Rust CLI & embedded Web Studio showing where AI coding agent tokens went | **9 crates** (~35K SLoC) · cross-checked vs. `ccusage` (47 Codex + 14 Claude days) · test-enforced zero-network / no prompts stored · EN / 繁中 · crates.io |
 
 **Also featured:** [AccelScope](https://github.com/Ian684/AccelScope) · [StallMap](https://github.com/Ian684/StallMap) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) · [LogRation](https://github.com/Ian684/LogRation) · [AI-security-practicing](https://github.com/Ian684/AI-security-practicing)
 
 <p align="center">
-  <img src="assets/demo-v1.0.gif" alt="Fault-V — live INT8 CNN inference on PYNQ-Z2" width="80%">
+  <img src="https://raw.githubusercontent.com/Ian684/fault-v/main/docs/figures/demo-v1.0.gif" alt="Fault-V ??live INT8 CNN inference on PYNQ-Z2" width="80%">
   <br>
   <em>Fault-V running a full INT8 CNN on PYNQ-Z2 at 50 MHz.</em>
 </p>
 
 ## What I work on
 
-- **Hardware & EDA** — Custom RISC-V AI SoCs (SKY130 pre-tapeout), PYNQ-Z2 FPGA accelerators, and 31 standalone zero-dependency EDA tools
-- **Verifiable Developer & Ops Tools** — Local-first CLIs focused on counterexamples, crash replay, config drift, and CI/token diagnostics
-- **Security & Edge AI** — Security telemetry policy optimization, AI security practice, CTF writeups, and Raspberry Pi computer vision
-- **Algorithms & Judging Systems** — Online judge research, adaptive time limits, CPE/APCS tooling, and algorithm writeups
+- **Hardware & EDA** ??Custom RISC-V AI SoCs (SKY130 pre-tapeout), PYNQ-Z2 FPGA accelerators, and 31 standalone zero-dependency EDA tools
+- **Verifiable Developer & Ops Tools** ??Local-first CLIs focused on counterexamples, crash replay, config drift, and CI/token diagnostics
+- **Security & Edge AI** ??Security telemetry policy optimization, AI security practice, CTF writeups, and Raspberry Pi computer vision
+- **Algorithms & Judging Systems** ??Online judge research, adaptive time limits, CPE/APCS tooling, and algorithm writeups
 
 ## How I build
 
-- **Zero dependencies** — Python standard library only; each tool is a standalone repo.
-- **Offline-verifiable** — no API keys, deterministic `schema_version: "1.0"` JSON, committed examples.
-- **Counterexample-first** — return the smallest failing case or trace, not just a score.
-- **One command to check** — every claim ships with a way to reproduce it.
+- **Zero dependencies** ??Python standard library only; each tool is a standalone repo.
+- **Offline-verifiable** ??no API keys, deterministic `schema_version: "1.0"` JSON, committed examples.
+- **Counterexample-first** ??return the smallest failing case or trace, not just a score.
+- **One command to check** ??every claim ships with a way to reproduce it.
 
 ## RISC-V SoC and ASIC
 
-- **[fault-v](https://github.com/Ian684/fault-v)** — RISC-V RV32I multi-cycle SoC extended with 12 custom quantized-NN instructions, DMA, DOT4 accelerator, and 36 KiB SRAM, taken from RTL to pre-tapeout layout on open-source **SKY130** (LibreLane / OpenSTA / KLayout). **21.2×** faster INT8 dot product vs. base RV32I; **5.20×** CNN inference speedup on PYNQ-Z2; DRC/LVS/STA/IR-EM clean.
-- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** — Full software stack for the Fault-V RISC-V AI SoC (embedded OS, AI compiler, simulator, SDK, neural network library, debugger, IDE, and hardware research platform). Source code held until competition concludes.
-- **[verilog](https://github.com/Ian684/verilog)** — Standalone Verilog hardware modules and experiments.
+- **[fault-v](https://github.com/Ian684/fault-v)** ??RISC-V RV32I multi-cycle SoC extended with 12 custom quantized-NN instructions, DMA, DOT4 accelerator, and 36 KiB SRAM, taken from RTL to pre-tapeout layout on open-source **SKY130** (LibreLane / OpenSTA / KLayout). **21.2?** faster INT8 dot product vs. base RV32I; **5.20?** CNN inference speedup on PYNQ-Z2; DRC/LVS/STA/IR-EM clean.
+- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** ??Full software stack for the Fault-V RISC-V AI SoC (embedded OS, AI compiler, simulator, SDK, neural network library, debugger, IDE, and hardware research platform). Source code held until competition concludes.
+- **[verilog](https://github.com/Ian684/verilog)** ??Standalone Verilog hardware modules and experiments.
 
 ## FPGA Acceleration and EDA Toolchain
 
@@ -78,7 +78,7 @@ flowchart LR
 | **S5 · Impl & PPA** | [tcl-gen](https://github.com/Ian684/tcl-gen) · [util-budget](https://github.com/Ian684/util-budget) · [sta-digest](https://github.com/Ian684/sta-digest) · [pipe-cut](https://github.com/Ian684/pipe-cut) · [pwr-budget](https://github.com/Ian684/pwr-budget) · [synth-diff](https://github.com/Ian684/synth-diff) |
 | **S6 · Debug & Release** | [ila-digest](https://github.com/Ian684/ila-digest) · [fpga-bench](https://github.com/Ian684/fpga-bench) · [bit-manifest](https://github.com/Ian684/bit-manifest) |
 
-**Companion interactive / waveform tools:** [AccelScope](https://github.com/Ian684/AccelScope) (C/C++ loop → RTL/PnR exploration) · [StallMap](https://github.com/Ian684/StallMap) (streaming FIFO sizing & backpressure sim) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) (first-divergence VCD diff CLI)
+**Companion interactive / waveform tools:** [AccelScope](https://github.com/Ian684/AccelScope) (C/C++ loop ??RTL/PnR exploration) · [StallMap](https://github.com/Ian684/StallMap) (streaming FIFO sizing & backpressure sim) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) (first-divergence VCD diff CLI)
 
 **Quick try**
 
@@ -94,7 +94,7 @@ Local-first, reproducible CLIs built around minimal counterexamples, replay, and
 
 | Project | Lang | Description |
 | --- | --- | --- |
-| [token-autopsy](https://github.com/Ian684/token-autopsy) | Rust | Analyze where AI coding agent tokens went: flame graphs, waste findings, progress — local, no API key. |
+| [token-autopsy](https://github.com/Ian684/token-autopsy) | Rust | Analyze where AI coding agent tokens went: flame graphs, waste findings, progress ??local, no API key. |
 | [Confsequence](https://github.com/Ian684/Confsequence) | Rust | Trace config values to their sources, diff effective changes across Git revisions, and verify counterexamples offline. |
 | [recovery-cartographer](https://github.com/Ian684/recovery-cartographer) | Python | Bounded workflow recovery auditor with shortest counterexamples, SQLite crash replay, and an interactive recovery atlas. |
 | [patch-paradox](https://github.com/Ian684/patch-paradox) | Python | Auditor for order-sensitive JSON patches, minimal conflicts, and reproducible counterexamples. |
@@ -109,7 +109,7 @@ Local-first, reproducible CLIs built around minimal counterexamples, replay, and
 | Project | Lang | Description |
 | --- | --- | --- |
 | [LogRation](https://github.com/Ian684/LogRation) | Python | Offline security telemetry policy optimizer with verifiable replay, counterexamples, and an experimental FPGA accelerator. |
-| [AI-security-practicing](https://github.com/Ian684/AI-security-practicing) | — | Exploration and practice in AI security. |
+| [AI-security-practicing](https://github.com/Ian684/AI-security-practicing) | ??| Exploration and practice in AI security. |
 | [CTF_competition_writeups](https://github.com/Ian684/CTF_competition_writeups) | Python | Writeups and scripts from CTF security competitions. |
 | [picoctf_writeup](https://github.com/Ian684/picoctf_writeup) | Python | Solutions and notes for picoCTF challenges. |
 
