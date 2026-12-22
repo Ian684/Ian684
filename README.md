@@ -8,17 +8,31 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 
 [Portfolio](https://ian684.github.io/) · [All repositories](https://github.com/Ian684?tab=repositories)
 
-[Highlights](#highlights) · [What I work on](#what-i-work-on) · [RISC-V SoC & ASIC](#risc-v-soc-and-asic) · [FPGA & EDA](#fpga-acceleration-and-eda-toolchain) · [Dev tools](#offline-dev-reliability-and-simulation-tools) · [Security](#security-telemetry-and-ctf) · [Edge AI](#edge-ai-and-online-judge-systems) · [Practice](#competitive-programming-coursework-and-practice)
+<p align="center">
+  <a href="https://github.com/Ian684/fpga-flow/actions/workflows/ci.yml"><img src="https://github.com/Ian684/fpga-flow/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Ian684/fpga-flow/blob/main/LICENSE"><img src="assets/badges/license-mit.svg" alt="License: MIT"></a>
+  <a href="https://github.com/Ian684/fpga-flow"><img src="assets/badges/python-3.10.svg" alt="Python 3.10+"></a>
+  <img src="assets/badges/zero-deps.svg" alt="Zero dependencies">
+</p>
+
+[Highlights](#highlights) · [What I work on](#what-i-work-on) · [How I build](#how-i-build) · [RISC-V SoC & ASIC](#risc-v-soc-and-asic) · [FPGA & EDA](#fpga-acceleration-and-eda-toolchain) · [Dev tools](#offline-dev-reliability-and-simulation-tools) · [Security](#security-telemetry-and-ctf) · [Edge AI](#edge-ai-and-online-judge-systems) · [Practice](#competitive-programming-coursework-and-practice)
 
 ## Highlights
 
 | Project | What it is | Signal |
 | --- | --- | --- |
-| **[fault-v](https://github.com/Ian684/fault-v)** | RV32I multi-cycle SoC with 12 custom quantized-NN instructions, DMA, a DOT4 accelerator and 36 KiB SRAM — RTL to pre-tapeout layout on open-source SKY130 | **21.2×** INT8 dot product · **5.20×** CNN speedup on PYNQ-Z2 · DRC / LVS / STA / IR-EM clean |
+| **[fault-v](https://github.com/Ian684/fault-v)** | RV32I multi-cycle SoC with 12 custom quantized-NN instructions, DMA, a DOT4 accelerator and 36 KiB SRAM — RTL to pre-tapeout layout on open-source SKY130 | **21.2×** INT8 dot product · **5.20×** CNN speedup on PYNQ-Z2 · **744** SoC integration tests · **7,596** live inferences · **432,972** numerical checks · **195** stress rounds · DRC / LVS / STA / IR-EM clean |
+| **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** | Full software stack for the Fault-V RISC-V AI SoC — embedded OS, AI compiler, simulator, SDK, NN library, debugger, and IDE | Co-flagship with `fault-v` · Source held until competition concludes |
 | **[fpga-flow](https://github.com/Ian684/fpga-flow)** | Orchestrates **31** independent, zero-dependency Python EDA tools — run one alone or compose any subset | Feasibility → DSE & quant → RTL → audit → verification → PPA → release |
 | **[token-autopsy](https://github.com/Ian684/token-autopsy)** | Local Rust CLI that shows where your AI coding agent's tokens went | Flame graphs · waste findings · progress · no API key |
 
 **Also featured:** [AccelScope](https://github.com/Ian684/AccelScope) · [StallMap](https://github.com/Ian684/StallMap) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) · [LogRation](https://github.com/Ian684/LogRation) · [AI-security-practicing](https://github.com/Ian684/AI-security-practicing)
+
+<p align="center">
+  <img src="assets/demo-v1.0.gif" alt="Fault-V — live INT8 CNN inference on PYNQ-Z2" width="80%">
+  <br>
+  <em>Fault-V running a full INT8 CNN on PYNQ-Z2 at 50 MHz.</em>
+</p>
 
 ## What I work on
 
@@ -27,10 +41,17 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 - **Security & Edge AI** — Security telemetry policy optimization, AI security practice, CTF writeups, and Raspberry Pi computer vision
 - **Algorithms & Judging Systems** — Online judge research, adaptive time limits, CPE/APCS tooling, and algorithm writeups
 
+## How I build
+
+- **Zero dependencies** — Python standard library only; each tool is a standalone repo.
+- **Offline-verifiable** — no API keys, deterministic `schema_version: "1.0"` JSON, committed examples.
+- **Counterexample-first** — return the smallest failing case or trace, not just a score.
+- **One command to check** — every claim ships with a way to reproduce it.
+
 ## RISC-V SoC and ASIC
 
 - **[fault-v](https://github.com/Ian684/fault-v)** — RISC-V RV32I multi-cycle SoC extended with 12 custom quantized-NN instructions, DMA, DOT4 accelerator, and 36 KiB SRAM, taken from RTL to pre-tapeout layout on open-source **SKY130** (LibreLane / OpenSTA / KLayout). **21.2×** faster INT8 dot product vs. base RV32I; **5.20×** CNN inference speedup on PYNQ-Z2; DRC/LVS/STA/IR-EM clean.
-- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** — Planned software ecosystem hub for the Fault-V RISC-V AI SoC.
+- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** — Full software stack for the Fault-V RISC-V AI SoC (embedded OS, AI compiler, simulator, SDK, neural network library, debugger, IDE, and hardware research platform). Source code held until competition concludes.
 - **[verilog](https://github.com/Ian684/verilog)** — Standalone Verilog hardware modules and experiments.
 
 ## FPGA Acceleration and EDA Toolchain
