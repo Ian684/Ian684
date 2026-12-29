@@ -15,7 +15,7 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 | Project | What it is | Signal |
 | --- | --- | --- |
 | **[fault-v](https://github.com/Ian684/fault-v)** | RV32I multi-cycle SoC with 12 custom quantized-NN instructions, DMA, a DOT4 accelerator and 36 KiB SRAM — RTL to pre-tapeout layout on open-source SKY130 | **21.2×** INT8 dot product · **5.20×** CNN speedup on PYNQ-Z2 · **744** SoC integration tests · **7,596** live inferences · **432,972** numerical checks · **195** stress rounds · DRC / LVS / STA / IR-EM clean |
-| **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** | Full software stack for the Fault-V RISC-V AI SoC — embedded OS, AI compiler, simulator, SDK, NN library, debugger, and IDE | Co-flagship with `fault-v` · Source held until competition concludes |
+| **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** | Full software stack for the Fault-V RISC-V AI SoC — embedded OS, AI compiler, simulator, SDK, NN library, debugger, and IDE | Co-flagship with `fault-v` |
 | **[fpga-flow](https://github.com/Ian684/fpga-flow)** | Orchestrates **31** independent, zero-dependency Python EDA tools — run one alone or compose any subset | Feasibility → DSE & quant → RTL → audit → verification → PPA → release |
 | **[token-autopsy](https://github.com/Ian684/token-autopsy)** | Local Rust CLI & embedded Web Studio showing where AI coding agent tokens went | **9 crates** (~35K SLoC) · cross-checked vs. `ccusage` (47 Codex + 14 Claude days) · test-enforced zero-network / no prompts stored · EN / 繁中 · crates.io |
 
@@ -44,7 +44,7 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 ## RISC-V SoC and ASIC
 
 - **[fault-v](https://github.com/Ian684/fault-v)** — RISC-V RV32I multi-cycle SoC extended with 12 custom quantized-NN instructions, DMA, DOT4 accelerator, and 36 KiB SRAM, taken from RTL to pre-tapeout layout on open-source **SKY130** (LibreLane / OpenSTA / KLayout). **21.2×** faster INT8 dot product vs. base RV32I; **5.20×** CNN inference speedup on PYNQ-Z2; DRC/LVS/STA/IR-EM clean.
-- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** — Full software stack for the Fault-V RISC-V AI SoC (embedded OS, AI compiler, simulator, SDK, neural network library, debugger, IDE, and hardware research platform). Source code held until competition concludes.
+- **[fault-v-ecosystem](https://github.com/Ian684/fault-v-ecosystem)** — Full software stack for the Fault-V RISC-V AI SoC (embedded OS, AI compiler, simulator, SDK, neural network library, debugger, IDE, and hardware research platform).
 - **[verilog](https://github.com/Ian684/verilog)** — Standalone Verilog hardware modules and experiments.
 
 ## FPGA Acceleration and EDA Toolchain
