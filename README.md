@@ -149,7 +149,7 @@ Local-first, reproducible CLIs built around minimal counterexamples, replay, and
 <details>
 <summary><strong>Competitive Programming, Coursework &amp; Language Practice</strong> (click to expand)</summary>
 
-- **Competitive Programming & Algorithms:** [algorithm](https://github.com/Ian684/algorithm) · [Programming-Competition](https://github.com/Ian684/Programming-Competition) · [Competition-proof-document](https://github.com/Ian684/Competition-proof-document) · [apcs](https://github.com/Ian684/apcs) · [cpe_one_star](https://github.com/Ian684/cpe_one_star) · [cpe_two_stars](https://github.com/Ian684/cpe_two_stars) · [cpe_three_stars](https://github.com/Ian684/cpe_three_stars) · [cpe_four_stars](https://github.com/Ian684/cpe_four_stars)
+- **Competitive Programming & Algorithms:** [algorithm](https://github.com/Ian684/algorithm) · [Programming-Competition](https://github.com/Ian684/Programming-Competition) · [apcs](https://github.com/Ian684/apcs) · [cpe_one_star](https://github.com/Ian684/cpe_one_star) · [cpe_two_stars](https://github.com/Ian684/cpe_two_stars) · [cpe_three_stars](https://github.com/Ian684/cpe_three_stars) · [cpe_four_stars](https://github.com/Ian684/cpe_four_stars)
 - **Coursework & Personal Site:** [11501_CS203A](https://github.com/Ian684/11501_CS203A) (data structure assignments) · [Ian684.github.io](https://github.com/Ian684/Ian684.github.io)
 - **Language Practice:** [rust_project](https://github.com/Ian684/rust_project) · [c_project](https://github.com/Ian684/c_project) · [python-others](https://github.com/Ian684/python-others) · [shell-script](https://github.com/Ian684/shell-script) · [sql](https://github.com/Ian684/sql) · [jshtmlcss](https://github.com/Ian684/jshtmlcss) · [php](https://github.com/Ian684/php)
 
