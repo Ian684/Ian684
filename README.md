@@ -2,13 +2,13 @@
   <img src="assets/banner.png" alt="Ian684 — RISC-V, FPGA / EDA, Security & Offline Dev Tools" width="100%">
 </p>
 
-**RISC-V AI SoCs · FPGA acceleration & zero-dependency EDA · offline-verifiable developer tools**
+**RISC-V AI SoCs · FPGA acceleration & zero-dependency EDA · offline-verifiable developer tools** · Taiwan
 
 I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**, **offline-verifiable developer/reliability tools**, **security & Edge AI systems**, and **competitive programming / online judge projects** — mostly in **Verilog, Python, and Rust**.
 
 [Portfolio](https://ian684.github.io/) · [All repositories](https://github.com/Ian684?tab=repositories)
 
-[Highlights](#highlights) · [What I work on](#what-i-work-on) · [How I build](#how-i-build) · [RISC-V SoC & ASIC](#risc-v-soc-and-asic) · [FPGA & EDA](#fpga-acceleration-and-eda-toolchain) · [Dev tools](#offline-dev-reliability-and-simulation-tools) · [Security](#security-telemetry-and-ctf) · [Edge AI](#edge-ai-and-online-judge-systems) · [Practice](#competitive-programming-coursework-and-practice)
+[Highlights](#highlights) · [What I work on](#what-i-work-on) · [How I build](#how-i-build) · [RISC-V SoC & ASIC](#risc-v-soc-and-asic) · [FPGA & EDA](#fpga-acceleration-and-eda-toolchain) · [Dev tools](#offline-dev-reliability-and-simulation-tools) · [Security](#security-telemetry-and-ctf) · [Edge AI](#edge-ai-and-online-judge-systems) · [Contact](#contact)
 
 ## Highlights
 
@@ -21,11 +21,20 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 
 **Also featured:** [AccelScope](https://github.com/Ian684/AccelScope) · [StallMap](https://github.com/Ian684/StallMap) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) · [LogRation](https://github.com/Ian684/LogRation) · [AI-security-practicing](https://github.com/Ian684/AI-security-practicing)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ian684/fault-v/main/docs/figures/demo-v1.0.gif" alt="Fault-V — live INT8 CNN inference on PYNQ-Z2" width="80%">
-  <br>
-  <em>Fault-V running a full INT8 CNN on PYNQ-Z2 at 50 MHz.</em>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Ian684/fault-v"><img src="https://raw.githubusercontent.com/Ian684/fault-v/main/docs/figures/demo-v1.0.gif" alt="Fault-V — live INT8 CNN inference on PYNQ-Z2" width="100%"></a>
+      <br>
+      <em><strong>fault-v</strong> — live INT8 CNN inference on PYNQ-Z2 at 50 MHz.</em>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Ian684/token-autopsy"><img src="https://raw.githubusercontent.com/Ian684/token-autopsy/main/docs/images/demo.gif" alt="token-autopsy — local AI coding agent token analysis" width="100%"></a>
+      <br>
+      <em><strong>token-autopsy</strong> — local flame graphs &amp; waste findings, zero network.</em>
+    </td>
+  </tr>
+</table>
 
 ## What I work on
 
@@ -96,6 +105,15 @@ python -m fpga_flow run --profile p0-core --target pynq-z2 --html report.html
 
 ## Offline Dev, Reliability and Simulation Tools
 
+<p>
+  <a href="https://github.com/Ian684/token-autopsy/actions/workflows/ci.yml"><img src="https://github.com/Ian684/token-autopsy/actions/workflows/ci.yml/badge.svg" alt="token-autopsy CI"></a>
+  <a href="https://crates.io/crates/token-autopsy"><img src="https://img.shields.io/crates/v/token-autopsy.svg" alt="crates.io"></a>
+</p>
+
+```sh
+cargo install token-autopsy
+```
+
 Local-first, reproducible CLIs built around minimal counterexamples, replay, and zero external dependencies:
 
 | Project | Lang | Description |
@@ -128,8 +146,18 @@ Local-first, reproducible CLIs built around minimal counterexamples, replay, and
 | [pi_oj](https://github.com/Ian684/pi_oj) | JavaScript | Raspberry Pi online judge project. |
 | [cpe-monitor](https://github.com/Ian684/cpe-monitor) | Python | Automated CPE exam history monitor. |
 
-## Competitive Programming, Coursework and Practice
+<details>
+<summary><strong>Competitive Programming, Coursework &amp; Language Practice</strong> (click to expand)</summary>
 
-- **Competitive Programming & Algorithms:** [algorithm](https://github.com/Ian684/algorithm) · [Programming-Competition](https://github.com/Ian684/Programming-Competition) · [Competition-proof-document](https://github.com/Ian684/Competition-proof-document) · [apcs](https://github.com/Ian684/apcs) · [cpe_one_star](https://github.com/Ian684/cpe_one_star) · [cpe_two_stars](https://github.com/Ian684/cpe_two_stars) · [cpe_three_stars](https://github.com/Ian684/cpe_three_stars)
+- **Competitive Programming & Algorithms:** [algorithm](https://github.com/Ian684/algorithm) · [Programming-Competition](https://github.com/Ian684/Programming-Competition) · [Competition-proof-document](https://github.com/Ian684/Competition-proof-document) · [apcs](https://github.com/Ian684/apcs) · [cpe_one_star](https://github.com/Ian684/cpe_one_star) · [cpe_two_stars](https://github.com/Ian684/cpe_two_stars) · [cpe_three_stars](https://github.com/Ian684/cpe_three_stars) · [cpe_four_stars](https://github.com/Ian684/cpe_four_stars)
 - **Coursework & Personal Site:** [11501_CS203A](https://github.com/Ian684/11501_CS203A) (data structure assignments) · [Ian684.github.io](https://github.com/Ian684/Ian684.github.io)
 - **Language Practice:** [rust_project](https://github.com/Ian684/rust_project) · [c_project](https://github.com/Ian684/c_project) · [python-others](https://github.com/Ian684/python-others) · [shell-script](https://github.com/Ian684/shell-script) · [sql](https://github.com/Ian684/sql) · [jshtmlcss](https://github.com/Ian684/jshtmlcss) · [php](https://github.com/Ian684/php)
+
+</details>
+
+## Contact
+
+Based in **Taiwan** — open to collaboration and discussions around **RISC-V SoC, FPGA/EDA, Rust systems tooling, and AI security**.
+
+- Portfolio: [ian684.github.io](https://ian684.github.io/)
+- GitHub: [@Ian684](https://github.com/Ian684) (or open an issue in the relevant repo)
