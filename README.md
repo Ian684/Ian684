@@ -19,7 +19,7 @@ I build **RISC-V SoCs**, **FPGA acceleration & zero-dependency EDA toolchains**,
 | **[fpga-flow](https://github.com/Ian684/fpga-flow)** | Orchestrates **31** independent, zero-dependency Python EDA tools — run one alone or compose any subset | Feasibility → DSE & quant → RTL → audit → verification → PPA → release |
 | **[token-autopsy](https://github.com/Ian684/token-autopsy)** | Local Rust CLI & embedded Web Studio showing where AI coding agent tokens went | **9 crates** (~35K SLoC) · cross-checked vs. `ccusage` (47 Codex + 14 Claude days) · test-enforced zero-network / no prompts stored · EN / 繁中 · crates.io |
 
-**Also featured:** [AccelScope](https://github.com/Ian684/AccelScope) · [StallMap](https://github.com/Ian684/StallMap) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) · [LogRation](https://github.com/Ian684/LogRation) · [AI-security-practicing](https://github.com/Ian684/AI-security-practicing)
+**Also featured:** [fpga-hil](https://github.com/Ian684/fpga-hil) · [AccelScope](https://github.com/Ian684/AccelScope) · [StallMap](https://github.com/Ian684/StallMap) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) · [LogRation](https://github.com/Ian684/LogRation) · [AI-security-practicing](https://github.com/Ian684/AI-security-practicing)
 
 <table>
   <tr>
@@ -93,7 +93,7 @@ flowchart TB
 | **S5 · Impl & PPA** | [tcl-gen](https://github.com/Ian684/tcl-gen) · [util-budget](https://github.com/Ian684/util-budget) · [sta-digest](https://github.com/Ian684/sta-digest) · [pipe-cut](https://github.com/Ian684/pipe-cut) · [pwr-budget](https://github.com/Ian684/pwr-budget) · [synth-diff](https://github.com/Ian684/synth-diff) |
 | **S6 · Debug & Release** | [ila-digest](https://github.com/Ian684/ila-digest) · [fpga-bench](https://github.com/Ian684/fpga-bench) · [bit-manifest](https://github.com/Ian684/bit-manifest) |
 
-**Companion interactive / waveform tools:** [AccelScope](https://github.com/Ian684/AccelScope) (C/C++ loop → RTL/PnR exploration) · [StallMap](https://github.com/Ian684/StallMap) (streaming FIFO sizing & backpressure sim) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) (first-divergence VCD diff CLI)
+**Companion interactive / HIL / waveform tools:** [fpga-hil](https://github.com/Ian684/fpga-hil) (PYNQ-Z2 & PYNQ-ZU HIL runner, DMA fuzzer, `bisect` & SVG dashboard, Rust) · [AccelScope](https://github.com/Ian684/AccelScope) (C/C++ loop → RTL/PnR exploration) · [StallMap](https://github.com/Ian684/StallMap) (streaming FIFO sizing & backpressure sim) · [vcd-diverge](https://github.com/Ian684/vcd-diverge) (first-divergence VCD diff CLI)
 
 **Quick try**
 
